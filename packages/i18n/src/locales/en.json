@@ -1,0 +1,63 @@
+{
+  "common": {
+    "appName": "PayPulse",
+    "retry": "Retry",
+    "loading": "Loading...",
+    "loadMore": "Load more",
+    "search": "Search",
+    "currency": "Currency",
+    "language": "Language",
+    "all": "All"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "transactions": "Transactions",
+    "payouts": "Payouts",
+    "statement": "Statement"
+  },
+  "dashboard": {
+    "title": "Overview",
+    "grossVolume": "Gross volume",
+    "netSettled": "Net settled",
+    "successRate": "Success rate",
+    "refundRate": "Refund rate",
+    "transactions": "Transactions",
+    "revenueTrend": "Revenue trend",
+    "liveFeed": "Live activity"
+  },
+  "transactions": {
+    "title": "Transactions",
+    "id": "ID",
+    "date": "Date",
+    "customer": "Customer",
+    "method": "Method",
+    "amount": "Amount",
+    "status": "Status",
+    "empty": "No transactions match your filters",
+    "emptyHint": "Try clearing a filter or widening the date range.",
+    "searchPlaceholder": "Search by ID or customer",
+    "newCount": "{{count}} new"
+  },
+  "payouts": {
+    "title": "Payouts",
+    "destination": "Destination",
+    "retry": "Retry payout",
+    "retrying": "Retrying...",
+    "empty": "No payouts yet"
+  },
+  "status": {
+    "pending": "Pending",
+    "succeeded": "Succeeded",
+    "failed": "Failed",
+    "refunded": "Refunded",
+    "disputed": "Disputed",
+    "processing": "Processing",
+    "paid": "Paid"
+  },
+  "errors": {
+    "generic": "Something went wrong",
+    "loadTransactions": "Could not load transactions",
+    "loadKpis": "Could not load metrics",
+    "loadPayouts": "Could not load payouts"
+  }
+}

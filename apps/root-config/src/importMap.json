@@ -1,0 +1,7 @@
+{
+  "imports": {
+    "@paypulse/mfe-dashboard": "//localhost:9001/assets/spa.js",
+    "@paypulse/mfe-transactions": "//localhost:9002/assets/spa.js",
+    "@paypulse/mfe-payouts": "//localhost:9003/assets/spa.js"
+  }
+}

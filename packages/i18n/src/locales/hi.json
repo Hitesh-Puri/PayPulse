@@ -1,0 +1,63 @@
+{
+  "common": {
+    "appName": "PayPulse",
+    "retry": "पुनः प्रयास करें",
+    "loading": "लोड हो रहा है...",
+    "loadMore": "और देखें",
+    "search": "खोजें",
+    "currency": "मुद्रा",
+    "language": "भाषा",
+    "all": "सभी"
+  },
+  "nav": {
+    "dashboard": "डैशबोर्ड",
+    "transactions": "लेनदेन",
+    "payouts": "भुगतान",
+    "statement": "विवरण"
+  },
+  "dashboard": {
+    "title": "अवलोकन",
+    "grossVolume": "कुल मात्रा",
+    "netSettled": "शुद्ध निपटान",
+    "successRate": "सफलता दर",
+    "refundRate": "वापसी दर",
+    "transactions": "लेनदेन",
+    "revenueTrend": "राजस्व रुझान",
+    "liveFeed": "लाइव गतिविधि"
+  },
+  "transactions": {
+    "title": "लेनदेन",
+    "id": "आईडी",
+    "date": "तारीख",
+    "customer": "ग्राहक",
+    "method": "विधि",
+    "amount": "राशि",
+    "status": "स्थिति",
+    "empty": "आपके फ़िल्टर से कोई लेनदेन मेल नहीं खाता",
+    "emptyHint": "कोई फ़िल्टर हटाएँ या तारीख सीमा बढ़ाएँ।",
+    "searchPlaceholder": "आईडी या ग्राहक से खोजें",
+    "newCount": "{{count}} नए"
+  },
+  "payouts": {
+    "title": "भुगतान",
+    "destination": "गंतव्य",
+    "retry": "भुगतान पुनः प्रयास करें",
+    "retrying": "पुनः प्रयास हो रहा है...",
+    "empty": "अभी तक कोई भुगतान नहीं"
+  },
+  "status": {
+    "pending": "लंबित",
+    "succeeded": "सफल",
+    "failed": "विफल",
+    "refunded": "वापस किया गया",
+    "disputed": "विवादित",
+    "processing": "प्रसंस्करण",
+    "paid": "भुगतान किया गया"
+  },
+  "errors": {
+    "generic": "कुछ गलत हो गया",
+    "loadTransactions": "लेनदेन लोड नहीं हो सके",
+    "loadKpis": "मेट्रिक्स लोड नहीं हो सके",
+    "loadPayouts": "भुगतान लोड नहीं हो सके"
+  }
+}

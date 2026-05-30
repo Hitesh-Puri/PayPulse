@@ -1,0 +1,7 @@
+{
+  "imports": {
+    "@paypulse/mfe-dashboard": "http://localhost:9001/src/spa.tsx",
+    "@paypulse/mfe-transactions": "http://localhost:9002/src/spa.tsx",
+    "@paypulse/mfe-payouts": "http://localhost:9003/src/spa.tsx"
+  }
+}

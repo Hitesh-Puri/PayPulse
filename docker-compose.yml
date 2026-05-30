@@ -1,0 +1,60 @@
+services:
+  bff:
+    build:
+      context: .
+      dockerfile: apps/bff/Dockerfile
+    ports:
+      - "4000:4000"
+    environment:
+      - PORT=4000
+      - NODE_ENV=production
+      - CORS_ORIGIN=http://localhost:9000
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://localhost:4000/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+
+  root-config:
+    build:
+      context: .
+      dockerfile: apps/root-config/Dockerfile
+    ports:
+      - "9000:80"
+    depends_on:
+      - bff
+      - mfe-dashboard
+      - mfe-transactions
+      - mfe-payouts
+
+  mfe-dashboard:
+    build:
+      context: .
+      dockerfile: apps/mfe-dashboard/Dockerfile
+    ports:
+      - "9001:80"
+
+  mfe-transactions:
+    build:
+      context: .
+      dockerfile: apps/mfe-transactions/Dockerfile
+    ports:
+      - "9002:80"
+
+  mfe-payouts:
+    build:
+      context: .
+      dockerfile: apps/mfe-payouts/Dockerfile
+    ports:
+      - "9003:80"
+
+  mfe-statement:
+    build:
+      context: .
+      dockerfile: apps/mfe-statement/Dockerfile
+    ports:
+      - "3001:3000"
+    environment:
+      - BFF_URL=http://bff:4000
+    depends_on:
+      - bff

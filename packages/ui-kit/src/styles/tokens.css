@@ -1,0 +1,49 @@
+:root {
+  --pp-color-bg: #0b0f17;
+  --pp-color-surface: #141a24;
+  --pp-color-surface-alt: #1c2430;
+  --pp-color-border: #28313f;
+  --pp-color-text: #e8edf4;
+  --pp-color-text-muted: #97a3b6;
+  --pp-color-primary: #ff3b5b;
+  --pp-color-primary-text: #ffffff;
+  --pp-color-success: #2dd4a7;
+  --pp-color-warning: #f5b740;
+  --pp-color-danger: #ff5d5d;
+  --pp-color-info: #4aa3ff;
+}
+
+[data-theme="light"] {
+  --pp-color-bg: #f5f7fb;
+  --pp-color-surface: #ffffff;
+  --pp-color-surface-alt: #eef2f8;
+  --pp-color-border: #d8e0ec;
+  --pp-color-text: #0b0f17;
+  --pp-color-text-muted: #5b6677;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--pp-color-bg);
+  color: var(--pp-color-text);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+@keyframes pp-shimmer {
+  0% {
+    background-position: -400px 0;
+  }
+  100% {
+    background-position: 400px 0;
+  }
+}
+
+@keyframes pp-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

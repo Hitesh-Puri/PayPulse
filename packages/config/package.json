@@ -1,0 +1,25 @@
+{
+  "name": "@paypulse/config",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "files": [
+    "eslint-preset.cjs",
+    "tsconfig.base.json",
+    "tsconfig.react.json"
+  ],
+  "main": "eslint-preset.cjs",
+  "scripts": {
+    "lint": "echo \"(config) nothing to lint\"",
+    "typecheck": "echo \"(config) nothing to typecheck\"",
+    "clean": "echo \"(config) nothing to clean\""
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^7.18.0",
+    "@typescript-eslint/parser": "^7.18.0",
+    "eslint": "^8.57.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-react": "^7.35.0",
+    "eslint-plugin-react-hooks": "^4.6.2"
+  }
+}
